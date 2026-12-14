@@ -14,7 +14,7 @@
 ## 🚀 About Me
 
 ```bash
-┌──[bravemrx@localhost]─[~]
+┌──[bravemrx@github]─[~]
 └──╼ $ whoami
 > Full Stack Developer · Network Engineer · Linux SysAdmin · Security Researcher
 ```
